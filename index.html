@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umara Coffee | Temukan Ketenangan</title>
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Brand / Logo -->
+            <a href="#beranda" class="brand">
+                <img src="images/umaralogo.png" alt="Umara Coffee Logo" class="brand-logo">
+                <span>Umara Coffee</span>
+            </a>
+            
+            <!-- Hamburger Menu (Mobile) -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Menu List -->
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#beranda" class="active">Home</a></li>
+                <li><a href="#tentang">About Us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#suasana">Like Vibes</a></li>
+                <li><a href="#kontak">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content placeholders -->
+    <main>
+        <!-- Section 1: Hero Section dengan Video/Foto & Efek Resleting -->
+        <section id="beranda" class="hero-slider-section">
+    <!-- Slides Container -->
+    <div class="slides-container" id="slidesContainer">
+        
+        <!-- Slide 1 (Video) -->
+        <div class="slide active" data-type="image" data-duration="10000">
+            <img src="images/hero2.jpg" class="slide-media" alt="Atmosphere Umara Coffee">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <h1 class="zipper-text"><span>Umara</span> <span>the Finegood.</span></h1>
+                <p class="slide-desc">Always your go-to spot to pause and share stories about Bali.</p>
+                <div class="slide-buttons">
+                <a href="story.html" class="hero-btn">Our Story</a>
+                <a href="https://maps.app.goo.gl/jqFpTXfRyz2Y3Evd7" class="hero-btn">Locations</a>
+            </div>
+            </div>
+            
+        </div>
+
+        <!-- Slide 2 (Foto) -->
+        <div class="slide" data-type="image" data-duration="10000">
+            <img src="images/hero2.jpg" class="slide-media" alt="Atmosphere Umara Coffee">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <h1 class="zipper-text"><span>Lokal</span> <span>Roastery.</span></h1>
+                <p class="slide-desc">A flavor that will always be a companion on your journey today.</p>
+            </div>
+        </div>
+
+        <!-- Slide 3 (Video) -->
+        <div class="slide" data-type="video">
+            <video muted playsinline class="slide-media" onended="handleMediaEnd()">
+                <source src="images/herovid.mp4" type="video/mp4">
+                Browser Anda tidak mendukung video.
+            </video>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <h1 class="zipper-text"><span>Comfortable</span> <span>Space.</span></h1>
+                <p class="slide-desc">A comfortable place to share how you are navigating it all.</p>
+            </div>
+        </div>
+
+        <!-- Slide 4 (Foto) -->
+        <div class="slide" data-type="image" data-duration="10000">
+            <img src="images/hero3.jpg" class="slide-media" alt="Coffee and Pastry">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <h1 class="zipper-text"><span>the Flavors</span> <span>we make</span></h1>
+                <p class="slide-desc">a gulp that gives the impression that you are coming back.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Navigation Dots (Otomatis dibuat 4 titik oleh JS) -->
+    <div class="dots-container" id="dotsContainer"></div>
+</section>
+        <section id="tentang" class="about-section">
+            <div class="about-container">
+                
+                <!-- Left Column: Text & Button -->
+                <div class="about-content">
+                    <span class="about-tag">OUR STORY</span>
+                    <h2 class="about-title">
+                        <span>Hai!! We're</span> 
+                        <span>Here</span>
+                    </h2>
+                    <p class="about-desc">
+                        We built this place not merely to brew coffee, but to create a sanctuary amidst the bustle of the world. In a time when days rush by too quickly, Umara stands as a haven for anyone wishing to take a deep breath, regain their focus, and savor a moment of warmth without haste.
+                    </p>
+                    <div class="about-buttons">
+                        <a href="#menu" class="about-btn">Explore Menu</a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Grayscale Image -->
+                <div class="about-image-wrapper">
+                    <img src="images/uma1.jpeg" alt="About Umara Coffee" class="about-img grayscale">
+                </div>
+
+            </div>
+        </section>
+        <!-- Section 3: Menu & Signatures -->
+<section id="menu" class="menu-section">
+    <div class="menu-container">
+        <!-- Judul & Subjudul -->
+        <div class="menu-header">
+            <span class="menu-tag">DISCOVER</span>
+            <h2 class="menu-main-title">Our Signature</h2>
+        </div>
+
+        <!-- 3 Display Box Menu -->
+        <div class="menu-grid">
+            <!-- Menu 1 -->
+            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Strawberry Matcha', 'A signature blend of rich espresso, fresh milk, and authentic local palm sugar with a lingering sweet aftertaste.', 'Bold, Sweet, Creamy, Caramel')">
+                <img src="images/uma1.jpeg" alt="Umara Palm Latte" class="menu-card-img">
+                <div class="menu-card-overlay"></div>
+                <h3 class="menu-card-title">Strawberry Matcha</h3>
+            </div>
+
+            <!-- Menu 2 -->
+            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Umara Butterscoth', 'Freshly steamed milk with vanilla-flavored syrup, marked with espresso and a drizzle of caramel.', 'Sweet, Smooth, Buttery')">
+                <img src="images/uma1.jpeg" alt="Caramel Macchiato" class="menu-card-img">
+                <div class="menu-card-overlay"></div>
+                <h3 class="menu-card-title">Umara Butterscoth</h3>
+            </div>
+
+            <!-- Menu 3 -->
+            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Kopi Susu Umara', 'Steeped for 12 hours, paired with a splash of fresh citrus and tonic water for a refreshing twist.', 'Citrusy, Refreshing, Crisp')">
+                <img src="images/uma1.jpeg" alt="Tropical Cold Brew" class="menu-card-img">
+                <div class="menu-card-overlay"></div>
+                <h3 class="menu-card-title">Kopi Susu Umara</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Pop-up (Detail Menu ala "The Finegood") -->
+    <div id="menuModal" class="menu-modal">
+        <div class="modal-content-wrapper">
+            <!-- Tombol Kembali / Close -->
+            <button class="modal-back-btn" onclick="closeMenuModal()">← Back</button>
+
+            <div class="modal-grid">
+                <!-- Sisi Kiri: Foto Zoom -->
+                <div class="modal-img-container">
+                    <img id="modalImg" src="" alt="Menu Detail" class="modal-img">
+                </div>
+
+                <!-- Sisi Kanan: Teks Nama, Deskripsi, & Flavor -->
+                <div class="modal-text-container">
+                    <span class="modal-category">SIGNATURE SELECTION</span>
+                    <h3 id="modalTitle" class="modal-title"></h3>
+                    <p id="modalDesc" class="modal-desc"></p>
+                    
+                    <div class="modal-flavor-box">
+                        <span class="flavor-label">Flavor Notes:</span>
+                        <p id="modalFlavor" class="modal-flavor"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Section Classic Coffee (Horizontal Scroll / Geser Kiri Kanan) -->
+<div class="classic-coffee-wrapper">
+    <div class="classic-header">
+        <h3 class="classic-title">Classic Coffee</h3>
+        <p class="classic-subtitle">Timeless brews crafted to perfection.</p>
+    </div>
+
+    <!-- Container 5 Foto yang Bisa Digeser -->
+    <div class="classic-scroll-container">
+        
+        <!-- Classic Item 1 -->
+        <div class="classic-card">
+            <img src="images/uma1.jpeg" alt="Espresso" class="classic-card-img">
+            <div class="classic-card-overlay"></div>
+            <h4 class="classic-card-title">Espresso</h4>
+        </div>
+
+        <!-- Classic Item 2 -->
+        <div class="classic-card">
+            <img src="images/uma1.jpeg" alt="Americano" class="classic-card-img">
+            <div class="classic-card-overlay"></div>
+            <h4 class="classic-card-title">Black Coffee</h4>
+        </div>
+
+        <!-- Classic Item 3 -->
+        <div class="classic-card">
+            <img src="images/uma1.jpeg" alt="Cappuccino" class="classic-card-img">
+            <div class="classic-card-overlay"></div>
+            <h4 class="classic-card-title">Cappuccino</h4>
+        </div>
+
+        <!-- Classic Item 4 -->
+        <div class="classic-card">
+            <img src="images/uma1.jpeg" alt="Cafe Latte" class="classic-card-img">
+            <div class="classic-card-overlay"></div>
+            <h4 class="classic-card-title">Caffe Latte</h4>
+        </div>
+
+        <!-- Classic Item 5 -->
+        <div class="classic-card">
+            <img src="images/uma1.jpeg" alt="Piccolo" class="classic-card-img">
+            <div class="classic-card-overlay"></div>
+            <h4 class="classic-card-title">Piccolo</h4>
+        </div>
+
+    </div>
+</div>
+</section>
+        <!-- Section 4: Atmosphere (Ramai & Kolase Abstrak) -->
+<section id="suasana" class="atmosphere-section">
+    <div class="atmosphere-container">
+        
+        <!-- Header / Judul Utama -->
+        <div class="atmosphere-header">
+            <span class="atmosphere-tag">MOMENTS & SPACES</span>
+            <h2 class="atmosphere-main-title">The Living Vibes</h2>
+        </div>
+
+        <!-- Layout Utama: Kolase Foto Abstrak & Blok Teks yang Bervariasi -->
+        <div class="atmosphere-grid-abstract">
+            
+            <!-- Elemen Teks 1 (Kiri Atas) -->
+            <div class="atmos-text-block block-1">
+                <span class="small-label">01 / Sanctuary</span>
+                <p>A quiet corner carved out for deep focus, steaming cups, and unhurried afternoon thoughts.</p>
+            </div>
+
+            <!-- Kolase Foto 1 (Posisi Absolut/Abstrak) -->
+            <div class="atmos-photo-box photo-1">
+                <img src="images/hero2.jpg" alt="Atmosphere 1" class="atmos-img">
+            </div>
+
+            <!-- Kolase Foto 2 -->
+            <div class="atmos-photo-box photo-2">
+                <img src="images/hero3.jpg" alt="Atmosphere 2" class="atmos-img">
+            </div>
+
+            <!-- Elemen Teks Besar (Tengah/Menyatu dengan Kolase) -->
+            <div class="atmos-text-block block-large">
+                <h3 class="giant-quote">"Where time slows down and every conversation lingers."</h3>
+            </div>
+
+            <!-- Kolase Foto 3 -->
+            <div class="atmos-photo-box photo-3">
+                <img src="images/uma1.jpeg" alt="Atmosphere 3" class="atmos-img">
+            </div>
+
+            <!-- Elemen Teks 2 (Kanan Bawah) -->
+            <div class="atmos-text-block block-2">
+                <span class="small-label">02 / Warmth</span>
+                <p>Designed with earthy tones, natural light filtering through leaves, and the gentle hum of espresso machines.</p>
+            </div>
+
+            <!-- Kolase Foto 4 -->
+            <div class="atmos-photo-box photo-4">
+                <img src="images/hero2.jpg" alt="Atmosphere 4" class="atmos-img">
+            </div>
+
+        </div>
+    </div>
+</section>
+        <!-- Section 5: Contact & Footer -->
+<section id="kontak" class="contact-section">
+    <div class="contact-container">
+        
+        <!-- Header Kontak -->
+        <div class="contact-header">
+            <span class="contact-tag">GET IN TOUCH</span>
+            <h2 class="contact-main-title">Let's Connect With Us</h2>
+            <p class="contact-subtitle">Have a question, feedback, or want to collaborate? Drop us a message below.</p>
+        </div>
+
+        <!-- Layout Kontak: Info & Formulir -->
+        <div class="contact-grid">
+            
+            <!-- Kolom Kiri: Informasi Lokasi & Kontak -->
+            <div class="contact-info-box">
+                <h3 class="info-heading">Visit Our Space</h3>
+                <p class="info-detail">Jl. Lanyahan, Petulu, Kecamatan Ubud, Kabupaten Gianyar</p>
+                
+                <h3 class="info-heading" style="margin-top: 30px;">Opening Hours</h3>
+                <p class="info-detail">Monday – Sunday<br>08.00 AM – 10.00 PM</p>
+
+                <h3 class="info-heading" style="margin-top: 30px;">Direct Contact</h3>
+                <p class="info-detail">Email: hello@umaracoffee.my.id<br>Phone: +62 812-3456-7890</p>
+            </div>
+
+            <!-- Kolom Kanan: Formulir Pesan -->
+            <!-- Kolom Kanan: Instagram Feed & Social Media Icons -->
+<div class="contact-social-wrapper">
+    <div class="instagram-feed-header">
+        <span class="ig-handle">@umaracoffee</span>
+        <p class="ig-subtitle">Follow our daily moments on Instagram</p>
+    </div>
+
+    <!-- Grid Feed Instagram (Misal 4 Foto) -->
+    <div class="ig-feed-grid">
+        <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
+            <img src="images/uma1.jpeg" alt="Instagram Feed 1">
+        </a>
+        <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
+            <img src="images/hero2.jpg" alt="Instagram Feed 2">
+        </a>
+        <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
+            <img src="images/hero3.jpg" alt="Instagram Feed 3">
+        </a>
+        <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
+            <img src="images/hero2.jpg" alt="Instagram Feed 4">
+        </a>
+    </div>
+
+    <!-- Ikon Sosial Media (Instagram & TikTok) di Bawah Feed -->
+    <div class="social-icons-container">
+        <a href="https://www.instagram.com/umaracoffee?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-icon-btn" title="Instagram">
+            <!-- Ikon SVG Instagram -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            <span>Instagram</span>
+        </a>
+        <a href="https://tiktok.com" target="_blank" class="social-icon-btn" title="TikTok">
+            <!-- Ikon SVG TikTok -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+            <span>TikTok</span>
+        </a>
+    </div>
+</div>
+
+        </div>
+    </div>
+
+    <!-- Footer Suksma Creative -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>Umara Coffee</h3>
+                <p>Find your calm in every sip.</p>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Umara Coffee. All rights reserved.</p>
+                <p class="suksma-credit">Designed & Developed by <span>Suksma Creative</span></p>
+            </div>
+        </div>
+    </footer>
+</section>
+    </main>
+    <!-- ========================================== -->
+<!-- MODAL EVENT / PAMFLET (LAYOUT ASIMETRIS) -->
+<!-- ========================================== -->
+<div id="eventModal" class="modal-overlay">
+    <div class="modal-content">
+        <!-- Tombol Close -->
+        <button class="modal-close" id="closeModal">&times;</button>
+        
+        <!-- 1. Bagian Judul Utama di Atas -->
+        <div class="modal-header-box">
+            <span class="modal-tag">SPECIAL EVENT</span>
+            <h2 class="modal-title">Fun Run at Umara</h2>
+        </div>
+
+        <!-- 2. Baris Teks Pendukung Atas (Kiri & Kanan) -->
+        <div class="modal-top-texts">
+            <div class="modal-badge-text"> Fun Run with Umara</div>
+            <div class="modal-info-text"> Sunday, 22 August 2026</div>
+        </div>
+
+        <!-- 3. Teks Kiri Menengah -->
+        <div class="modal-side-text-left">
+            <p>Run here with us—but don't get left behind. Let's go, runners!.</p>
+        </div>
+
+        <!-- 4. Bagian Gambar / Pamflet di Tengah-Bawah -->
+        <div class="modal-img-box">
+            <img src="images/uma1.jpeg" alt="Pamflet Event Umara Coffee" class="modal-pamflet-img">
+        </div>
+
+        <!-- 5. Teks Kecil Pendukung di Kiri & Kanan Bawah -->
+        <div class="modal-bottom-left-notes">
+            <span>Get Discount</span>
+            <span>Rice field vibes</span>
+            <span>17.00 WITA - Finish</span>
+        </div>
+
+        <div class="modal-bottom-right-box">
+            <p class="modal-cta">See you here!</p>
+        </div>
+    </div>
+</div>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const modal = document.getElementById('eventModal');
+        const closeBtn = document.getElementById('closeModal');
+
+        // Modal langsung muncul otomatis saat halaman dibuka
+        if (modal) {
+            modal.style.display = 'flex';
+        }
+
+        // Tutup modal ketika tombol 'X' diklik
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => {
+                modal.style.display = 'none';
+            });
+        }
+
+        // Tutup modal ketika area luar kotak modal diklik
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    });
+</script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
