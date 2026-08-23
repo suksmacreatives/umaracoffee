@@ -136,22 +136,22 @@
         <!-- 3 Display Box Menu -->
         <div class="menu-grid">
             <!-- Menu 1 -->
-            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Strawberry Matcha', 'A signature blend of rich espresso, fresh milk, and authentic local palm sugar with a lingering sweet aftertaste.', 'Bold, Sweet, Creamy, Caramel')">
-                <img src="images/uma1.jpeg" alt="Umara Palm Latte" class="menu-card-img">
+            <div class="menu-card" onclick="openMenuModal('images/matchasig.PNG', 'Strawberry Matcha', 'A signature blend of rich matcha, fresh milk, and authentic local strawberry jam  with a lingering sweet aftertaste.', 'Bold, Sweet, Creamy, strawberry')">
+                <img src="images/matchasig.PNG" alt="Strawberry Matcha" class="menu-card-img">
                 <div class="menu-card-overlay"></div>
                 <h3 class="menu-card-title">Strawberry Matcha</h3>
             </div>
 
             <!-- Menu 2 -->
-            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Umara Butterscoth', 'Freshly steamed milk with vanilla-flavored syrup, marked with espresso and a drizzle of caramel.', 'Sweet, Smooth, Buttery')">
-                <img src="images/uma1.jpeg" alt="Caramel Macchiato" class="menu-card-img">
+            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Umara Butterscoth', 'Freshly steamed milk with butterscotch-flavored syrup, marked with espresso and a drizzle of creamer.', 'Sweet, Smooth, Buttery')">
+                <img src="images/uma1.jpeg" alt="Umara Butterscoth" class="menu-card-img">
                 <div class="menu-card-overlay"></div>
                 <h3 class="menu-card-title">Umara Butterscoth</h3>
             </div>
 
             <!-- Menu 3 -->
-            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Kopi Susu Umara', 'Steeped for 12 hours, paired with a splash of fresh citrus and tonic water for a refreshing twist.', 'Citrusy, Refreshing, Crisp')">
-                <img src="images/uma1.jpeg" alt="Tropical Cold Brew" class="menu-card-img">
+            <div class="menu-card" onclick="openMenuModal('images/uma1.jpeg', 'Kopi Susu Umara', 'Freshly brew milk with brownsugar-flavored syrup, marked with espresso and a drizzle of caramel.', 'Sweet, Smooth, Caramel')">
+                <img src="images/uma1.jpeg" alt="Kopi Susu Umara" class="menu-card-img">
                 <div class="menu-card-overlay"></div>
                 <h3 class="menu-card-title">Kopi Susu Umara</h3>
             </div>
@@ -253,7 +253,7 @@
 
             <!-- Kolase Foto 1 (Posisi Absolut/Abstrak) -->
             <div class="atmos-photo-box photo-1">
-                <img src="images/hero2.jpg" alt="Atmosphere 1" class="atmos-img">
+                <img src="images/pos3.png" alt="Atmosphere 1" class="atmos-img">
             </div>
 
             <!-- Kolase Foto 2 -->
@@ -268,7 +268,7 @@
 
             <!-- Kolase Foto 3 -->
             <div class="atmos-photo-box photo-3">
-                <img src="images/uma1.jpeg" alt="Atmosphere 3" class="atmos-img">
+                <img src="images/pos5.png" alt="Atmosphere 3" class="atmos-img">
             </div>
 
             <!-- Elemen Teks 2 (Kanan Bawah) -->
@@ -322,16 +322,16 @@
     <!-- Grid Feed Instagram (Misal 4 Foto) -->
     <div class="ig-feed-grid">
         <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
-            <img src="images/uma1.jpeg" alt="Instagram Feed 1">
+            <img src="images/pos1.png" alt="Instagram Feed 1">
         </a>
         <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
-            <img src="images/hero2.jpg" alt="Instagram Feed 2">
+            <img src="images/pos2.png" alt="Instagram Feed 2">
         </a>
         <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
-            <img src="images/hero3.jpg" alt="Instagram Feed 3">
+            <img src="images/pos3.png" alt="Instagram Feed 3">
         </a>
         <a href="https://www.instagram.com/p/DbvFFpeAV1h/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="ig-feed-item">
-            <img src="images/hero2.jpg" alt="Instagram Feed 4">
+            <img src="images/pos5.png" alt="Instagram Feed 4">
         </a>
     </div>
 
@@ -396,7 +396,7 @@
 
         <!-- 4. Bagian Gambar / Pamflet di Tengah-Bawah -->
         <div class="modal-img-box">
-            <img src="images/livemusic.PNG" alt="Pamflet Event Umara Coffee" class="modal-pamflet-img">
+            <img src="images/music.PNG" alt="Pamflet Event Umara Coffee" class="modal-pamflet-img">
         </div>
 
         <!-- 5. Teks Kecil Pendukung di Kiri & Kanan Bawah -->
@@ -411,7 +411,52 @@
         </div>
     </div>
 </div>
+
+<!-- ========================================== -->
+<!-- FLOATING SPOTIFY WIDGET -->
+<!-- ========================================== -->
+<div id="spotifyWidgetContainer" class="spotify-floating-container">
+    <!-- Tombol Toggle On/Off -->
+    <button id="spotifyToggleBtn" class="spotify-toggle-btn" title="Toggle Spotify Music">
+        <!-- Ikon Logo Spotify (SVG) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.599-.12-.42.18-.78.6-.9 4.56-1.02 8.52-.6 11.76 1.38.36.24.48.72.24 1.02zm1.44-3.84c-.301.42-.84.6-1.26.3-3.24-1.98-8.16-2.58-11.94-1.41-.48.14-1.01-.12-1.15-.6-.14-.48.12-1.01.6-1.15 4.32-1.32 9.72-.66 13.56 1.74.42.3.6.84.3 1.42zm.12-4.02C13.44 7.32 7.8 7.14 4.56 8.1c-.6.18-1.2-.18-1.38-.78-.18-.6.18-1.2.78-1.38 3.72-1.14 10.02-.96 14.34 1.62.54.3.72 1.02.42 1.56-.3.54-1.02.72-1.56.42z"/>
+        </svg>
+        <span id="spotifyToggleText">Music</span>
+    </button>
+
+    <!-- Box Pemutar Spotify -->
+    <div id="spotifyPlayerBox" class="spotify-player-box">
+        <!-- Ganti URL embed di bawah dengan link playlist Spotify Anda -->
+        <iframe style="border-radius:12px" 
+            src="https://open.spotify.com/embed/playlist/3igvcKPIOI0kAYrwGCJrgL?si=FaN7csscRmmaOl9a9ZfU9Q" 
+            width="100%" 
+            height="152" 
+            frameBorder="0" 
+            allowfullscreen="" 
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+            loading="lazy">
+        </iframe>
+    </div>
+</div>
+
 <script>
+    // Script untuk Tombol On/Off Widget Spotify
+    document.addEventListener("DOMContentLoaded", function() {
+        const toggleBtn = document.getElementById('spotifyToggleBtn');
+        const playerBox = document.getElementById('spotifyPlayerBox');
+
+        toggleBtn.addEventListener('click', function() {
+            if (playerBox.style.display === 'none' || playerBox.style.display === '') {
+                playerBox.style.display = 'block';
+                toggleBtn.classList.add('active');
+            } else {
+                playerBox.style.display = 'none';
+                toggleBtn.classList.remove('active');
+            }
+        });
+    });
+
     document.addEventListener("DOMContentLoaded", function() {
         const modal = document.getElementById('eventModal');
         const closeBtn = document.getElementById('closeModal');
