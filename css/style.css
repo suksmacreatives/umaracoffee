@@ -743,21 +743,24 @@ body {
 
 /* Kartu Menu Classic (Tanpa Pop-up, Fixed Ukuran) */
 .classic-card {
-    position: relative;
-    min-width: 220px; /* Lebar tetap tiap kotak */
-    height: 280px;    /* Tinggi kotak */
-    border-radius: 6px;
+    flex: 0 0 auto;
+    width: 200px; /* Atur lebar card sesuai keinginan */
+    background-color: var(--bg-color, #FDFBF7); /* Background opsional jika foto tidak memenuhi card */
+    border-radius: 12px;
     overflow: hidden;
-    scroll-snap-align: start;
-    flex-shrink: 0;
-    box-shadow: 0 8px 20px rgba(61, 43, 31, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
 .classic-card-img {
     width: 100%;
-    height: 100%;
-    object-fit: cover; 
-    transition: transform 0.5s ease;
+    height: auto;        
+    max-height: 250px;   
+    object-fit: contain; 
+    display: block;
 }
 
 .classic-card:hover .classic-card-img {
@@ -1365,22 +1368,23 @@ body {
     line-height: 1.5;
 }
 
-/* 4. Area Gambar / Pamflet (Fleksibel Menyesuaikan Ukuran Foto) */
 .modal-img-box {
-    align-self: center;        /* Memposisikan box di tengah secara rapi */
+    align-self: center;
     width: 100%;
-    max-width: 350px;          /* Batas lebar maksimal box */
+    max-width: 320px;    
+    background-color: transparent; 
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 10px 25px rgba(61, 43, 31, 0.12);
-    background-color: #f7f5f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .modal-pamflet-img {
     display: block;
-    width: 100%;               
-    height: auto;              /* KUNCI UTAMA: Tinggi otomatis mengikuti rasio asli foto */
-    object-fit: contain;       /* Foto tampil utuh tanpa terpotong */
+    width: 100%;
+    height: auto;             
+    object-fit: contain;      
 }
 
 /* 5. Catatan Bawah */
